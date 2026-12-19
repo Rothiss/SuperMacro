@@ -47,3 +47,12 @@
 - `README.md` is the user doc (usage + function/slash-command reference); `CHANGELOG.md`
   holds the version history.
 - Version strings disagree: `.toc` says `3.19`, `SUPERMACRO_VERSION` in `SuperMacro.lua` is `"3.18"`.
+
+## Git policy
+
+Personal-use fork — no upstream pull requests. Never run `git commit`, `git push`,
+`git pull`, `git merge`, or `git rebase`; only read-only commands (`git diff`,
+`git status`, `git log`, `git show`). Upstream sync is handled by the CI
+`rothiss-sync.yml` (rebase + Discord alert on conflict); leave committing/pushing
+to the maintainer.
+
